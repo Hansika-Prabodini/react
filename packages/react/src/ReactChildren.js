@@ -230,7 +230,7 @@ function mapIntoArray(
             // $FlowFixMe[incompatible-type] Flow incorrectly thinks React.Portal doesn't have a key
             (mappedChild.key != null &&
             (!child || child.key !== mappedChild.key)
-              ? escapeUserProvidedKey(
+              ? escape(
                   // $FlowFixMe[unsafe-addition]
                   '' + mappedChild.key, // eslint-disable-line react-internal/safe-string-coercion
                 ) + '/'
