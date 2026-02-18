@@ -86,11 +86,12 @@ export default function getComponentNameFromType(type: mixed): string | null {
       if (enableViewTransition) {
         return 'ViewTransition';
       }
-    // Fall through
+      break;
     case REACT_TRACING_MARKER_TYPE:
       if (enableTransitionTracing) {
         return 'TracingMarker';
       }
+      break;
   }
   if (typeof type === 'object') {
     if (__DEV__) {
